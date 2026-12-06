@@ -78,10 +78,16 @@ GOTRAN is a FORTRAN-like interactive programming language for the IBM 1620. The 
 * X26-5743-2_1620_Model_1_Reference_Card.pdf: IBM 1620 Model 1 reference card
 * X26-5852-2_1620_Model_2_Reference_Card.pdf: IBM 1620 Model 2 reference card
 
-### YouTube videos about the 1620 baseball game
+### YouTube videos
+
+#### About the 1620 baseball game
 
 * [The Story of the First Baseball Video Game Ever Made | Friday Night Arcade](https://www.youtube.com/watch?v=IbH7UZ83kzY)
 * IBM 1620 Software Library: at <https://www.youtube.com/watch?v=N12pQBiRd7A&t=2208> and later in the same video at <https://www.youtube.com/watch?v=N12pQBiRd7A&t=3813>
+
+#### Other
+
+* [IBM 1620 plays "Jingle Bells" (1965)](https://www.youtube.com/watch?v=1ETIZ4ejuAY) over a nearby radio
 
 ### Links
 
