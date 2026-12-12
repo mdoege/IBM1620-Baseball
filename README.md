@@ -23,13 +23,13 @@ To quit SIMH, press Ctrl-E and then enter "q" and press Return.
 
 #### Py1620 (Python)
 
-[Py1620](https://github.com/mdoege/Py1620), my own IBM 1620 emulator in Python, can now also run the baseball game, so that is another option:
+[Py1620](https://github.com/mdoege/Py1620), my own IBM 1620 emulator in Python, can now also run the baseball game, so that is another option.
 
 To run the baseball game with sense switch 3 enabled, to play only a single game per team:
 
 ```python3 py1620.py base.txt 0010```
 
-Output will scroll by very quickly by default. If you want a more accurate speed, set the ```SLOW``` parameter on line 7 of py1620.py to True.
+Output will scroll by very quickly by default. If you want more historically accurate speed, set the ```SLOW``` parameter on line 7 of py1620.py to True.
 
 To exit the emulator, press Ctrl-C to get to the debugger, and then enter "q" and press Return to quit.
 
