@@ -2,15 +2,46 @@
 
 ## Running the 1960s Burgeson baseball game in an IBM 1620 emulator
 
-You will need either [OpenSIMH](https://opensimh.org/) or a recent version of [SIMH](http://simh.trailing-edge.com/). Alternatively, my own [IBM 1620 emulator in Python](https://github.com/mdoege/Py1620) can also run the baseball game, so that is another option.
+### Available IBM 1620 emulators
 
-When using SIMH:
+#### SIMH (written in C)
 
-* Get the i1620 binary for your platform:
-    * Windows: Download SIMH and extract the i1620 binary: [Windows builds of SIMH](https://github.com/simh/Win32-Development-Binaries)
-    * Linux, Mac: Build SIMH from source. Use ```make i1620``` to only build that binary.
-* Run ```i1620 base.simh```. The game should start. Enter date, time and the names of nine players (or just a random first letter instead). Then the simulation will run.
-* To quit SIMH, press Ctrl-E and then enter q and press Return.
+You will need either [OpenSIMH](https://github.com/open-simh/simh) or [SIMH 4](https://github.com/simh/simh). A recent version of [SIMH 3](http://simh.trailing-edge.com/) (like 3.12) should also work.
+
+Get the i1620 binary for your platform:
+
+* Windows: Download SIMH and extract the i1620 binary: [Windows builds of SIMH](https://github.com/simh/Win32-Development-Binaries)
+* Linux, Mac: Build SIMH from source. Use ```make i1620``` to only build that binary.
+
+Now run the emulator with:
+
+```i1620 base.simh```
+
+The game should start. Enter date, time and the names of nine players (or just a random first letter instead). Then the simulation will run.
+
+To quit SIMH, press Ctrl-E and then enter "q" and press Return.
+
+#### Py1620 (Python)
+
+[Py1620](https://github.com/mdoege/Py1620), my own IBM 1620 emulator in Python, can now also run the baseball game, so that is another option:
+
+To run the baseball game with sense switch 3 enabled, to play only a single game per team:
+
+```python3 py1620.py base.txt 0010```
+
+Output will scroll by very quickly by default. If you want a more accurate speed, set the ```SLOW``` parameter on line 7 of py1620.py to True.
+
+To exit the emulator, press Ctrl-C to get to the debugger, and then enter "q" and press Return to quit.
+
+#### retro-1620 (JavaScript)
+
+Finally, Paul Kimpel's browser-based IBM 1620 emulator [retro-1620](https://github.com/pkimpel/retro-1620) also works:
+
+Go to the [emulator page](https://www.phkimpel.us/IBM-1620/webUI/1620.html) and click the "Start" button. Several windows should pop up (unless your browser settings block them that is). Go to the card reader window, select "base.txt" as your input file, and click the red "Load" button. The cards will be slowly read in.
+
+After loading has finished, use the typewriter window to interact with the game. Remember to end your lines with a "#" (number sign) instead of just hitting Return!
+
+To quit the emulator (and close all its windows), double-click the power switch on the main IBM 1620 control panel.
 
 ### Roster of players
 
